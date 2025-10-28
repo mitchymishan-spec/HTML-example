@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    background-color:rgb(44, 42, 42);
+    flex-direction:column;
+    font-style: italic;
+    font-size: x-large;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content:end;
+    background-attachment: fixed;
+}
+.container div{
+    margin: 20px;
+    padding: 10px;
+    color: rgb(182, 182, 236);
+    background-color: rgb(23, 36, 1);
+    border-radius: 40%;
+    text-align: center;
+}

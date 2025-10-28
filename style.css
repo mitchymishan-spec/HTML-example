@@ -1,0 +1,25 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: white;
+}
+form{
+    background-color: gray;
+    border-radius: 15px;
+    text-align: center;
+}
+label{
+    width: 100%;text-emphasis: none;
+    padding: 15px;
+    align-self: center;
+    border-radius: 15px;
+    font-weight: bold;
+}
+button{
+    background-color: darkblue;
+    border-radius: 20px;
+    color: white;
+}
+button:hover{
+    background-color: white;
+    color: black;
+}
